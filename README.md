@@ -1,4 +1,4 @@
-# 📊 TradeZone SQL Data Cleaning & Business Analysis
+# TradeZone SQL Data Cleaning & Business Analysis
 
 ##  Project Overview
 
